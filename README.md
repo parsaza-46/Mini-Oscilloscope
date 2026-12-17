@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="Mini-Oscilloscope.jpg" width="700">
+</p>
 # Mini Oscilloscope (STM32F103C8T6)
 
 An in-progress digital measurement project based on the STM32F103C8T6. The current firmware measures the frequency and period of an input signal using timer input capture and displays the results on a 16x2 character LCD. An Arduino UNO sketch is included to generate test signals.
