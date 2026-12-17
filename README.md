@@ -94,7 +94,7 @@ The Python source code will be published in a future update after development an
 
 **Parsa Zarean**
 
-Electronics Student | Embedded Systems & PCB Design Enthusiast
+Electronics Student at Abuzar Technical High School | PCB Design | STM32 | Altium Designer
 
 GitHub: [@parsaza-46](https://github.com/parsaza-46)
 
