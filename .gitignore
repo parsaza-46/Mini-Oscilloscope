@@ -1,0 +1,20 @@
+# IAR generated output
+**/Obj/
+**/List/
+**/*.dep
+**/*.o
+**/*.out
+**/*.map
+**/*.bin
+**/*.hex
+**/*.elf
+**/*.d
+**/*.crun
+**/*.cspy.*
+**/settings/
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+*.bak
+*~
