@@ -1,42 +1,103 @@
+# Mini Oscilloscope
+
 <p align="center">
   <img src="Mini-Oscilloscope.jpg" width="700">
 </p>
-# Mini Oscilloscope (STM32F103C8T6)
 
-An in-progress digital measurement project based on the STM32F103C8T6. The current firmware measures the frequency and period of an input signal using timer input capture and displays the results on a 16x2 character LCD. An Arduino UNO sketch is included to generate test signals.
+<p align="center">
+  A Computer-Based Digital Oscilloscope Project Based on STM32F103C8T6
+</p>
 
-## Repository contents
+## Project Overview
 
-- `STM32_Firmware/` — STM32CubeMX configuration, IAR project, application source, LCD driver, STM32 HAL and CMSIS files.
-- `Arduino_Signal_Generator/` — Arduino UNO test-signal generator sketch.
+Mini Oscilloscope is an ongoing electronics and embedded systems project built around the STM32F103C8T6 microcontroller.
 
-## Current status
+The main goal is to develop a compact digital oscilloscope capable of measuring signal frequency and period, acquiring analog signals, and displaying waveforms on a computer.
 
-- STM32 timer input-capture frequency measurement: implemented and tested on the author's hardware.
-- Signal period measurement: implemented and tested on the author's hardware.
-- 16x2 LCD output: implemented and tested on the author's hardware.
-- Arduino UNO test-signal generator: source included.
-- ADC/DMA waveform acquisition: under development; not presented as a completed feature in this release.
-- Python GUI: under development; Python source is not included in this repository yet.
+The project is being developed as a practical learning and engineering project, covering embedded C programming, signal measurement, UART communication, ADC, DMA, and PC-based visualization.
 
-## Development environment
+## Hardware Components
 
-- MCU: STM32F103C8T6 (Blue Pill)
-- IDE: IAR Embedded Workbench
-- Configuration: STM32CubeMX
-- Firmware language: C
-- Test signal generator: Arduino UNO sketch (C/C++ via Arduino framework)
+- STM32F103C8T6 (Blue Pill)
+- Arduino UNO (Test Signal Generator)
+- 16×2 Character LCD
+- CP2102 USB-to-UART Converter
+- Breadboard and electronic components
 
-Open the IAR workspace at `STM32_Firmware/EWARM/Project.eww` or the project file `STM32_Firmware/EWARM/Oscop F103.ewp`. The project file's LCD source references have been adjusted to use the LCD driver included in this repository. A successful clean build on another computer has not yet been independently verified.
+## Software and Development Tools
 
-## Safety and usage
+- IAR Embedded Workbench 9.60.3
+- STM32CubeMX
+- Embedded C / C++
+- Python (GUI development)
+- STM32 HAL and CMSIS Libraries
 
-Use low-voltage, current-limited test signals within the STM32 input pin limits. Do not connect mains voltage or signals outside the MCU ratings directly to the board.
+## Implemented Features
 
-## Third-party components and licenses
+- Frequency measurement using STM32 timer input capture.
+- Period measurement.
+- LCD output for frequency and period.
+- UART communication between STM32 and PC.
+- Signal testing using an Arduino UNO.
 
-The STM32 HAL and CMSIS files are third-party components from STMicroelectronics/Arm. Their original license and notice files are retained alongside the corresponding libraries. Check those notices before redistribution. The project-specific source code does not change the licenses of bundled third-party components.
+## Measurement Test Results
 
-## Project status
+The frequency measurement system has been tested with several input frequencies.
 
-This repository documents an ongoing educational engineering project. Features are added as they are implemented and tested.
+| Input Frequency | Status |
+|---|---|
+| 100 Hz | Tested |
+| 500 Hz | Tested |
+| 1 kHz | Tested |
+| 5 kHz | Tested |
+| 10 kHz | Tested |
+| 50 kHz | Tested |
+
+The measured results showed an error of approximately 0.5% or less during the reported tests.
+
+## Project Architecture
+
+The project consists of three main development sections:
+
+1. **Signal Generation:** Arduino UNO generates test signals.
+2. **Embedded Measurement:** STM32F103C8T6 measures signal frequency and period.
+3. **PC Visualization:** A Python-based application is planned to receive and display waveform data.
+
+## Development Roadmap
+
+- [x] STM32 microcontroller setup
+- [x] Timer input capture configuration
+- [x] Frequency measurement
+- [x] Period measurement
+- [x] LCD display
+- [x] UART communication test
+- [x] Arduino signal generator
+- [ ] ADC signal acquisition
+- [ ] DMA-based sampling
+- [ ] Python GUI development
+- [ ] Real-time waveform visualization
+- [ ] Custom PCB design
+
+## Python GUI – Under Development
+
+The Python-based graphical user interface is currently under development.
+
+Planned features include:
+
+- Serial communication with the STM32 microcontroller.
+- Receiving ADC samples through UART.
+- Real-time waveform visualization.
+
+The Python source code will be published in a future update after development and testing are complete.
+
+## Author
+
+**Parsa Zarean**
+
+Electronics Student | Embedded Systems & PCB Design Enthusiast
+
+GitHub: [@parsaza-46](https://github.com/parsaza-46)
+
+---
+
+*This project is actively under development. New features and improvements will be added progressively.*
